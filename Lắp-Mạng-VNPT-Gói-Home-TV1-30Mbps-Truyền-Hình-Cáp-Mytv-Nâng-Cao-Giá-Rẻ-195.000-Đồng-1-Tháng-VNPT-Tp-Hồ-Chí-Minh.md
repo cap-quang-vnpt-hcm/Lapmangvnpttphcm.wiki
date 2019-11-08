@@ -5,6 +5,7 @@ TRUNG TÂM KINH DOANH VNPT TP HỒ CHÍ MINH
 **> KM 11/2019: Trả trước 6 tháng tặng thêm 2 tháng, trả trước 12 tháng tặng thêm 4 tháng.**
 ## Gói Combo Internet Và Truyền Hình Mytv HomeTV1
 **1. Địa bàn áp dụng:** dành riêng KH lắp mạng tại Q.9, Q.12, Q.Thủ Đức, Q.Bình Tân, H.Bình Chánh, H.Nhà Bè, H.Hóc Môn, H.Củ Chi, H.Cần Giờ.
+
 **2. Nội dung gói cước:** 
 ### a/ Gói Home TV1 dành cho Smart TV
 - Tốc độ Internet cáp quang sau khi lắp mạng: 30Mbps
