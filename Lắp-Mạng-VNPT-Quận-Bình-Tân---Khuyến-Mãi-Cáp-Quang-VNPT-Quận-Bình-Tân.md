@@ -5,9 +5,9 @@
 > Khi cần đăng ký mạng internet cáp quang VNPT tại quận Bình Tân, quý khách có thể đăng ký qua **Hotline 0822700800** mà không cần đến điểm giao dịch VNPT.
 ## Khuyến mãi lắp đặt mạng internet cáp quang VNPT tại Quận Bình Tân
 ## Khuyến mãi Internet cáp quang VNPT tại quận Bình Tân tháng 11 năm 2019
->> Trang bị miễn phí 100% Modem
->> Trả trước 6 tháng tặng thêm 2 tháng
->> Trả trước 12 tháng tặng thêm 4 tháng.
+* Trang bị miễn phí 100% Modem.
+* Trả trước 6 tháng tặng thêm 2 tháng.
+* Trả trước 12 tháng tặng thêm 4 tháng.
 ## Các gói cước cáp quang KHCN được nhiều khách hàng lựa chọn trong năm 2019
 ### Gói cáp quang VNPT Home 3 - tốc độ 50 Mbps:
 Giá cước từng tháng: 259.000 đồng. Giá cước sau khuyến mãi 194.200 đồng/tháng.
