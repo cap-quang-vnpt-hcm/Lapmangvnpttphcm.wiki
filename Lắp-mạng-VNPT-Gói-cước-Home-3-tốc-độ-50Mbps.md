@@ -1,4 +1,4 @@
-# Lắp mạng VNPT - [Lăp mạng VNPT tại TpHCM tốc độ 50Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html) 
+# Lắp mạng VNPT - [Lắp mạng VNPT tại TpHCM tốc độ 50Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html) 
 ## Khuyến mãi 11/2019: trả trước 6 tháng tặng thêm 2 tháng, trả trước 12 tháng tặng thêm 4 tháng
 
 * Gói từng tháng: 259.000 đồng.
