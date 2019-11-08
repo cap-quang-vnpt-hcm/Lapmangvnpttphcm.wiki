@@ -8,12 +8,27 @@
 >> Trả trước 6 tháng tặng thêm 2 tháng
 >> Trả trước 12 tháng tặng thêm 4 tháng.
 ## Các gói cước cáp quang KHCN được nhiều khách hàng lựa chọn trong năm 2019
-### Gói cáp quang VNPT Home 3 - tốc độ 50Mbps:
+### Gói cáp quang VNPT Home 3 - tốc độ 50 Mbps:
 Giá cước từng tháng: 259.000 đồng. Giá cước sau khuyến mãi 194.200 đồng/tháng.
-### Gói cáp quang VNPT Home 2 - tốc độ 40Mbps:
+### Gói cáp quang VNPT Home 2 - tốc độ 40 Mbps:
 Giá cước từng tháng: 219.000 đồng. Giá cước sau khuyến mãi 164.250 đồng/tháng.
-### Gói cáp quang VNPT Home 1 - tốc độ 30Mbps:
+### Gói cáp quang VNPT Home 1 - tốc độ 30 Mbps:
 Giá cước từng tháng: 189.000 đồng. Giá cước sau khuyến mãi 141.750 đồng/tháng.
 ## QK cần đăng ký gói cước tốc độ cao hơn, mời tham khảo các gói cước sau:
-Gói cáp quang Home Net 150Mbps - CK quốc tế tối thiểu 2Mbps - 1 IP Tĩnh: 1.320.000 đồng. Giá cước sau khuyến mãi 1.131.000 đồng.
+### Gói cáp quang Home Net 150Mbps - CK quốc tế tối thiểu 2Mbps - 1 IP Tĩnh:
+Gói cước từng tháng: 1.320.000 đồng. Giá cước sau khuyến mãi 1.131.000 đồng.
+## GÓI CƯỚC CÁP QUANG VNPT DOANH NGHIỆP TỐC ĐỘ CAO TẠI QUẬN BÌNH TÂN
+### Gói cáp quang Fiber50+:
+* Tốc độ internet cáp quang: 50 Mbps
+* Tốc độ internet quốc tế: 20,5Mbps
+* Cam kết tốc độ quốc tế: 768Kbps
+* Cước từng tháng: 330.000 đồng
+### Gói cáp quang Fiber60Eco+:
+* Tốc độ internet cáp quang: 60 Mbps
+* Tốc độ internet quốc tế: 22,8 Mbps
+* Cam kết tốc độ quốc tế: 1 Mbps
+* Cước từng tháng: 396.000 đồng
+
+
+
 
