@@ -50,37 +50,37 @@ Giá cước từng tháng: 189.000 đồng. Giá cước sau khuyến mãi 141.
 ### Gói cáp quang Home Net 150Mbps - CK quốc tế tối thiểu 2Mbps - 1 IP Tĩnh:
 Gói cước từng tháng: 1.320.000 đồng. Giá cước sau khuyến mãi 1.131.000 đồng.
 ## GÓI CƯỚC CÁP QUANG VNPT DOANH NGHIỆP TỐC ĐỘ CAO TẠI QUẬN BÌNH TÂN
-### Gói cáp quang Fiber50+:
+### [Gói cáp quang Fiber50+:](http://vnpt24h.vn/fibervnn/goi-cuoc-doanh-nghiep-vnpt-2019.html)
 * Tốc độ internet cáp quang: 50 Mbps
 * Tốc độ internet quốc tế: 20,5Mbps
 * Cam kết tốc độ quốc tế: 768Kbps
 * IP động
 * Cước từng tháng: 330.000 đồng
-### Gói cáp quang Fiber60Eco+:
+### [Gói cáp quang Fiber60Eco+:](http://vnpt24h.vn/fibervnn/goi-cuoc-doanh-nghiep-vnpt-2019.html)
 * Tốc độ internet cáp quang: 60 Mbps
 * Tốc độ internet quốc tế: 22,8 Mbps
 * Cam kết tốc độ quốc tế: 1 Mbps
 * IP động
 * Cước từng tháng: 396.000 đồng
-### Gói cáp quang Fiber60+:
+### [Gói cáp quang Fiber60+:](http://vnpt24h.vn/fibervnn/goi-cuoc-doanh-nghiep-vnpt-2019.html)
 * Tốc độ internet cáp quang: 60 Mbps
 * Tốc độ internet quốc tế: 22,8 Mbps
 * Cam kết tốc độ quốc tế: 1,5 Mbps
 * IP động
 * Cước từng tháng: 660.000 đồng
-### Gói cáp quang Fiber80Eco+:
+### [Gói cáp quang Fiber80Eco+:](http://vnpt24h.vn/fibervnn/goi-cuoc-doanh-nghiep-vnpt-2019.html)
 * Tốc độ internet cáp quang: 80 Mbps
 * Tốc độ internet quốc tế: 28,8 Mbps
 * Cam kết tốc độ quốc tế: 1,5 Mbps
 * IP động
 * Cước từng tháng: 792.000 đồng
-### Gói cáp quang Fiber100Eco+:
+### [Gói cáp quang Fiber100Eco+:](http://vnpt24h.vn/fibervnn/goi-cuoc-doanh-nghiep-vnpt-2019.html)
 * Tốc độ internet cáp quang: 100 Mbps
 * Tốc độ internet quốc tế: 35 Mbps
 * Cam kết tốc độ quốc tế: 2 Mbps
 * IP động
 * Cước từng tháng: 1.320.000 đồng
-### Gói cáp quang Fiber150Eco+:
+### [Gói cáp quang Fiber150Eco+:](http://vnpt24h.vn/fibervnn/goi-cuoc-doanh-nghiep-vnpt-2019.html)
 * Tốc độ internet cáp quang: 150 Mbps
 * Tốc độ internet quốc tế: 50 Mbps
 * Cam kết tốc độ quốc tế: 4 Mbps
