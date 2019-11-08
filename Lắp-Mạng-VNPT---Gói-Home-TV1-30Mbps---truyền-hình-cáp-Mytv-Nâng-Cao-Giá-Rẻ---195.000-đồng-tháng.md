@@ -2,6 +2,7 @@ TRUNG TÂM KINH DOANH VNPT TP HỒ CHÍ MINH
 121 Pasteur, phường 6, quận 3, thành phố Hồ Chí Minh
 ------
 # LẮP MẠNG VNPT TẠI TP HỒ CHÍ MINH
+> KM 11/2019: Trả trước 6 tháng tặng thêm 2 tháng, trả trước 12 tháng tặng thêm 4 tháng.
 ## Gói Combo Internet Và Truyền Hình Mytv HomeTV1
 **1. Địa bàn áp dụng:** dành riêng KH lắp mạng tại Q.9, Q.12, Q.Thủ Đức, Q.Bình Tân, H.Bình Chánh, H.Nhà Bè, H.Hóc Môn, H.Củ Chi, H.Cần Giờ.
 **2. Nội dung gói cước:** 
@@ -20,5 +21,12 @@ TRUNG TÂM KINH DOANH VNPT TP HỒ CHÍ MINH
 - Gói mạng 6 tháng tặng 1 tháng: 1.434.000 đồng
 - Gói mạng 12 tháng tặng 3 tháng: 2.868.000 đồng.
 ----
-CÁC GÓI INTERNET, TRUYỀN HÌNH ĐƯỢC NHIỀU KHÁCH HÀNG LỰA CHỌN
+## CÁC GÓI INTERNET, TRUYỀN HÌNH ĐƯỢC NHIỀU KHÁCH HÀNG LỰA CHỌN
+* [Home 1](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mbps-home1.html)
+* [Home 2 tốc độ 40Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-40mb-home-2.html)
+* [Home 3 tốc độ 50Mbps - Lắp mạng VNPT tại TPHCM](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html)
+### COMBO INTERNET + TRUYỀN HÌNH:
+* [Home TV1 - 30Mbps - Lắp mạng và truyền hình VNPT](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mb-co-truyen-hinh-tu-205k-thang.html)
+* [Home TV2 - 40Mbps - Lắp mạng internet truyền hình VNPT](http://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html)
+* [Home TV3 - 50Mbps - Lắp mạng VNPT truyền hình Mytv tại Tphcm](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-tv3-toc-do-50mbps-va-tv-tu-232k-th.html)
 
