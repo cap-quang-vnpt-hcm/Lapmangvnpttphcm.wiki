@@ -20,6 +20,7 @@ TRUNG TÂM KINH DOANH VNPT TP HỒ CHÍ MINH
 - Gói mạng từng tháng: 239.000 đồng.
 - Gói mạng 6 tháng tặng 1 tháng: 1.434.000 đồng
 - Gói mạng 12 tháng tặng 3 tháng: 2.868.000 đồng.
+![VNPT Home TV](http://vnpt24h.vn/uploads/2019/08/homr-tv-vnpt-2019-768x429.gif)
 ----
 ## CÁC GÓI INTERNET, TRUYỀN HÌNH ĐƯỢC NHIỀU KHÁCH HÀNG LỰA CHỌN
 * [Home 1](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mbps-home1.html)
