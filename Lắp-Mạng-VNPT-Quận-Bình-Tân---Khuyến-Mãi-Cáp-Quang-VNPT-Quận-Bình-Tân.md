@@ -1,4 +1,4 @@
-![vnpt logo](http://vnpt24h.vn/uploads/2017/05/vnpt-logo-60x60.jpg)
+![vnpt logo](http://vnpt24h.vn/uploads/2017/05/vnpt-logo-60x60.jpg)TRUNG TÂM KINH DOANH VNPT TP HỒ CHÍ MINH. ĐC:121 Pasteur, phường 6, quận 3, thành phố Hồ Chí Minh. Hotline: 0822700800
 # LẮP MẠNG VNPT QUẬN BÌNH TÂN
 # KHUYẾN MÃI LẮP MẠNG VNPT BÌNH TÂN - CÁP QUANG VNPT BÌNH TÂN
 > Địa chỉ VNP Quận Bình Tân: 466 Kinh Dương Vương, 68 đường số 1 (khu tên lửa), 411 Nguyễn Thị Tú.
