@@ -86,5 +86,5 @@ Gói cước từng tháng: 1.320.000 đồng. Giá cước sau khuyến mãi 1.
 * Cam kết tốc độ quốc tế: 4 Mbps
 * IP Tĩnh
 * Cước từng tháng: 3.300.000 đồng
-****> HOTLINE TƯ VẤN VÀ ĐK DỊCH VỤ CÁP QUANG TRUYỀN HÌNH VNPT: 0822700800 - 0889616679****
-***
+> HOTLINE TƯ VẤN VÀ ĐK DỊCH VỤ CÁP QUANG TRUYỀN HÌNH VNPT: 0822700800 - 0889616679
+
