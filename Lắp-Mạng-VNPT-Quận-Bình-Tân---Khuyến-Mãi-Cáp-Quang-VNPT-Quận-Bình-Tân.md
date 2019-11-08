@@ -9,7 +9,7 @@
 * Trả trước 6 tháng tặng thêm 2 tháng.
 * Trả trước 12 tháng tặng thêm 4 tháng.
 ## Các gói cước cáp quang KHCN được nhiều khách hàng lựa chọn trong năm 2019
-### [http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html) - tốc độ 50 Mbps:
+### [http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html](Gói cáp quang VNPT Home3) - tốc độ 50 Mbps:
 Giá cước từng tháng: 259.000 đồng. Giá cước sau khuyến mãi 194.200 đồng/tháng.
 ### [http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-40mb-home-2.html](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-40mb-home-2.html) - tốc độ 40 Mbps:
 Giá cước từng tháng: 219.000 đồng. Giá cước sau khuyến mãi 164.250 đồng/tháng.
