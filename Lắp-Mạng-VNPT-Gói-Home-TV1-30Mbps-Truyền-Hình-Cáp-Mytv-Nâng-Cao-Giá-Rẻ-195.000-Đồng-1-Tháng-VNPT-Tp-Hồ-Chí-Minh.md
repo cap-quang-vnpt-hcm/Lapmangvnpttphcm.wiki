@@ -1,3 +1,4 @@
+![Vnpt Logo](http://vnpt24h.vn/uploads/2017/05/vnpt-logo.jpg)
 TRUNG TÂM KINH DOANH VNPT TP HỒ CHÍ MINH
 121 Pasteur, phường 6, quận 3, thành phố Hồ Chí Minh
 ------
