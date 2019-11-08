@@ -25,9 +25,9 @@ Chi tiêt vui lòng liên hệ: 0822700800 - 0889616679 Mr.Hiệp
 ![VNPT Home TV](http://vnpt24h.vn/uploads/2019/08/homr-tv-vnpt-2019-768x429.gif)
 ----
 ## CÁC GÓI INTERNET, TRUYỀN HÌNH ĐƯỢC NHIỀU KHÁCH HÀNG LỰA CHỌN
-* [Home 1](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mbps-home1.html)
-* [Home 2 tốc độ 40Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-40mb-home-2.html)
-* [Home 3 tốc độ 50Mbps - Lắp mạng VNPT tại TPHCM](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html)
+* [Home 1 tốc độ 30Mbps của vnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mbps-home1.html)
+* [Home 2 tốc độ 40Mbps của vnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-40mb-home-2.html)
+* [Home 3 tốc độ 50Mbps của vnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html)
 ### COMBO INTERNET + TRUYỀN HÌNH:
 * [Home TV1 - 30Mbps - Lắp mạng và truyền hình VNPT](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mb-co-truyen-hinh-tu-205k-thang.html)
 * [Home TV2 - 40Mbps - Lắp mạng internet truyền hình VNPT](http://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html)
