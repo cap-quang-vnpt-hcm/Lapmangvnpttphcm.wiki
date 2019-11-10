@@ -31,7 +31,5 @@
 * [Home TV2 - 40Mbps - Lắp mạng internet truyền hình VNPT](http://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html)
 * [Home TV3 - 50Mbps - Lắp mạng VNPT truyền hình Mytv tại Tphcm](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-tv3-toc-do-50mbps-va-tv-tu-232k-th.html)
 
-***
-
-
-Tag: #LapMangVnpt #LapInternetVnpt #TruyenHinhVnpt #GoiCuoc30MbpsVnpt #30Mbps #VnptInternet #VnptCapQuang #VnptMytv #Vnpt24h
+-------
+Tag: [#LapMangVnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-net-toc-do-150mb-wifi-vnpt-2019.html) [#LapInternetVnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-net-toc-do-150mb-wifi-vnpt-2019.html) [#TruyenHinhVnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-net-toc-do-150mb-wifi-vnpt-2019.html) [#GoiCuoc150MbpsVnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-net-toc-do-150mb-wifi-vnpt-2019.html) [#150Mbpsvnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-net-toc-do-150mb-wifi-vnpt-2019.html) #VnptInternet [#VnptCapQuang](http://vnpt24h.vn/) [#VnptMytv](http://vnpt24h.vn/) [#Vnpt24h](http://vnpt24h.vn/)
