@@ -1,4 +1,7 @@
-TRUNG TÂM KINH DOANH VNPT TP HỒ CHÍ MINH. Địa chỉ: 121 Pasteur, phường 6, quận 3, thành phố Hồ Chí Minh. Hotline: 0822700800 - 0889616679
+## TRUNG TÂM KINH DOANH VNPT TP HỒ CHÍ MINH.
+## Địa chỉ: 121 Pasteur, Phường 6, Quận 3, Thành phố Hồ Chí Minh.
+## Hotline: 0822700800 - 0889616679
+## Website: [http://vnpt24h.vn/](http://vnpt24h.vn/)
 ------
 # LẮP MẠNG VNPT TẠI TP HỒ CHÍ MINH
 **> KM 11/2019: Trả trước 6 tháng tặng thêm 2 tháng, trả trước 12 tháng tặng thêm 4 tháng.**
