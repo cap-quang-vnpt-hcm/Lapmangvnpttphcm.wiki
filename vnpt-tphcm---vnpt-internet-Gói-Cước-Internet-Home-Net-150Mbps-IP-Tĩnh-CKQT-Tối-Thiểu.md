@@ -21,7 +21,6 @@
 - Gói mạng 12 tháng tặng 3 tháng: **15.840.000 đồng.**
 
 #### Chi tiêt vui lòng liên hệ: 0822.700.800 - 0889.616.679 Mr.Hiệp (zalo, Viber...)
-![VNPT Home TV](http://vnpt24h.vn/uploads/2019/08/homr-tv-vnpt-2019-768x429.gif)
 ----
 ## CÁC GÓI INTERNET, TRUYỀN HÌNH CÁ NHÂN ĐƯỢC NHIỀU KHÁCH HÀNG LỰA CHỌN
 * [Home 1 tốc độ 30Mbps của vnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mbps-home1.html)
