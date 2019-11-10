@@ -24,9 +24,9 @@ TRUNG TÂM KINH DOANH VNPT TP HỒ CHÍ MINH. Địa chỉ: 121 Pasteur, phườ
 ![VNPT Home TV](http://vnpt24h.vn/uploads/2019/08/homr-tv-vnpt-2019-768x429.gif)
 ----
 ## [CÁC GÓI INTERNET, TRUYỀN HÌNH ĐƯỢC NHIỀU KHÁCH HÀNG LỰA CHỌN](http://vnpt24h.vn/bang-gia-cap-quang-vnpt)
-* [Home 1](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mbps-home1.html)
-* [Home 2 tốc độ 40Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-40mb-home-2.html)
-* [Home 3 tốc độ 50Mbps - Lắp mạng VNPT tại TPHCM](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html)
+* [Home 1 - VNPT tốc độ 30Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mbps-home1.html)
+* [Home 2 - VNPT tốc độ 40Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-40mb-home-2.html)
+* [Home 3 - VNPT tốc độ 50Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html)
 ### [COMBO INTERNET + TRUYỀN HÌNH:](http://vnpt24h.vn/bang-gia-cap-quang-vnpt)
 * [Home TV1 - 30Mbps - Lắp mạng và truyền hình VNPT](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mb-co-truyen-hinh-tu-205k-thang.html)
 * [Home TV2 - 40Mbps - Lắp mạng internet truyền hình VNPT](http://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html)
