@@ -24,6 +24,7 @@ dành riêng KH lắp mạng tại Q.9, Q.12, Q.Thủ Đức, Q.Bình Tân, H.B�
 - Gói mạng 6 tháng tặng 2 tháng: **1.434.000 đồng.**
 - Gói mạng 12 tháng tặng 4 tháng: **2.868.000 đồng.**
 Chi tiêt vui lòng liên hệ: 0822700800 - 0889616679 Mr.Hiệp
+https://youtu.be/LovDARwXDZk
 ![VNPT Home TV](http://vnpt24h.vn/uploads/2019/08/homr-tv-vnpt-2019-768x429.gif)
 ----
 ## CÁC GÓI INTERNET, TRUYỀN HÌNH ĐƯỢC NHIỀU KHÁCH HÀNG LỰA CHỌN
