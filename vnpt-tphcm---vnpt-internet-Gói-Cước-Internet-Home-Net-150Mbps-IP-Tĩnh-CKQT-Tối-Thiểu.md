@@ -12,6 +12,7 @@
 ## 2. Đối tượng đăng ký: KH cá nhân và KH doanh nghiệp.
 ## 3. Nội dung gói cước:
 - Tốc độ Internet cáp quang sau khi lắp mạng: 150Mbps
+**- Đặc biệt, 300Mbps các Game thông dụng.**
 - 1 IP tĩnh.
 - Cam kết tốc độ quốc tế tối thiểu: 2Mbps
 - Phí đấu nối hòa mạng: 330.000 đ, miễn phí khi trả trước từ 6 tháng.
