@@ -3,16 +3,16 @@ TRUNG TÂM KINH DOANH VNPT TP HỒ CHÍ MINH. Địa chỉ: 121 Pasteur, phườ
 # LẮP MẠNG VNPT TẠI TP HỒ CHÍ MINH
 **> KM 11/2019: Trả trước 6 tháng tặng thêm 2 tháng, trả trước 12 tháng tặng thêm 4 tháng.**
 ## Gói Combo Internet Và Truyền Hình Mytv HomeTV2 Tốc Độ 40Mbps
-**1. Địa bàn áp dụng:** toàn Tp Hồ Chí Minh, trừ các chung cư có quy định riêng
-**2. Nội dung gói cước:** 
-### [a/ Gói Home TV2 dành cho Smart TV](http://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html)
+### **1. Địa bàn áp dụng:** toàn Tp Hồ Chí Minh, trừ các chung cư có quy định riêng
+### **2. Nội dung gói cước**:
+#### [a/ Gói Home TV2 dành cho Smart TV](http://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html)
 - Tốc độ Internet cáp quang sau khi **lắp mạng**: **40Mbps**
 - Truyền hình Mytv gói nâng cao: 158 kênh và chùm kênh VTVCab
 - Mytv xem trên app Mytv được tải về SmartTV
 - Gói mạng từng tháng: 225.000 đồng.
 - Gói mạng 6 tháng tặng 1 tháng: 1.350.000 đồng
 - Gói mạng 12 tháng tặng 3 tháng: 2.700.000 đồng.
-### [b/ Gói Home TV2 40Mbps dành cho TV không tải được app MytvNET](http://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html)
+#### [b/ Gói Home TV2 40Mbps dành cho TV không tải được app MytvNET](http://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html)
 - VNPT trang bị SmartBox cấu hình cao.
 - Tốc độ Internet cáp quang sau khi lắp mạng: 40Mbps.
 - Truyền hình Mytv gói nâng cao: 158 kênh và chùm kênh VTVCab.
