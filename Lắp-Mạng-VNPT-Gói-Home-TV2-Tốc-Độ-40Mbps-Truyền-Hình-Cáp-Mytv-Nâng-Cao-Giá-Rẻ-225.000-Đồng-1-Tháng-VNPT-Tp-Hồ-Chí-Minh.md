@@ -24,13 +24,13 @@ TRUNG TÂM KINH DOANH VNPT TP HỒ CHÍ MINH. Địa chỉ: 121 Pasteur, phườ
 ![VNPT Home TV](http://vnpt24h.vn/uploads/2019/08/homr-tv-vnpt-2019-768x429.gif)
 ----
 ## [CÁC GÓI INTERNET, TRUYỀN HÌNH ĐƯỢC NHIỀU KHÁCH HÀNG LỰA CHỌN](http://vnpt24h.vn/bang-gia-cap-quang-vnpt)
-* [Home 1 - VNPT tốc độ 30Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mbps-home1.html)
-* [Home 2 - VNPT tốc độ 40Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-40mb-home-2.html)
-* [Home 3 - VNPT tốc độ 50Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html)
+* [Home 1 - VNPT tốc độ 30Mbps - 189.000 đ/tháng](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mbps-home1.html)
+* [Home 2 - VNPT tốc độ 40Mbps - 219.000 đ/tháng](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-40mb-home-2.html)
+* [Home 3 - VNPT tốc độ 50Mbps - 259.000 đ/tháng](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html)
 ### [COMBO INTERNET + TRUYỀN HÌNH:](http://vnpt24h.vn/bang-gia-cap-quang-vnpt)
-* [Home TV1 - 30Mbps - Lắp mạng và truyền hình VNPT](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mb-co-truyen-hinh-tu-205k-thang.html)
-* [Home TV2 - 40Mbps - Lắp mạng internet truyền hình VNPT](http://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html)
-* [Home TV3 - 50Mbps - Lắp mạng VNPT truyền hình Mytv tại Tphcm](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-tv3-toc-do-50mbps-va-tv-tu-232k-th.html)
-
+* [Home TV1 - 30Mbps - Lắp mạng và truyền hình VNPT - 195.000 đ/tháng](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mb-co-truyen-hinh-tu-205k-thang.html)
+* [Home TV2 - 40Mbps - Lắp mạng internet truyền hình VNPT - 225.000 đ/tháng](http://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html)
+* [Home TV3 - 50Mbps - Lắp mạng VNPT truyền hình Mytv tại Tphcm - 265.000 đ/tháng](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-tv3-toc-do-50mbps-va-tv-tu-232k-th.html)
+HOTLINE TƯ VẤN VÀ ĐĂNG KÝ MẠNG VNPT TẠI TP.HCM: **0822700800 - 0889616679**
 ***
 Tag: [#LapMangVnpt](http://vnpt24h.vn/) [#LapInternetVnpt](http://vnpt24h.vn/) [#TruyenHinhVnpt](http://vnpt24h.vn/bang-gia-cap-quang-vnpt) [#GoiCuoc40MbpsVnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-40mb-home-2.html) [#vnpt40Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-40mb-home-2.html) [#VnptInternet](http://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html) #VnptCapQuang [#VnptMytv](http://vnpt24h.vn/home-tv-vnpt-truyen-hinh-vnpt-wifi-vnpt) [#Vnpt24h](http://vnpt24h.vn/)
