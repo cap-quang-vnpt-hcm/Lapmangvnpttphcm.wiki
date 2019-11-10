@@ -6,7 +6,8 @@
 ------
 # LẮP MẠNG VNPT TẠI TP HỒ CHÍ MINH - GÓI CƯỚC IP TĨNH 150Mb
 **> Cập nhật 01/11/2019.**
-## Gói Internet IP tĩnh tốc độ 150Mbps
+## [Gói Internet IP tĩnh tốc độ 150Mbps](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-net-toc-do-150mb-wifi-vnpt-2019.html)
+![http://vnpt24h.vn/uploads/2019/08/gói_home_net.gif](Home Net 150Mbps - VNPT TpHCM)
 ## 1. Địa bàn áp dụng: toàn quốc.
 ## 2. Đối tượng đăng ký: KH cá nhân và KH doanh nghiệp.
 ## 3. Nội dung gói cước:
