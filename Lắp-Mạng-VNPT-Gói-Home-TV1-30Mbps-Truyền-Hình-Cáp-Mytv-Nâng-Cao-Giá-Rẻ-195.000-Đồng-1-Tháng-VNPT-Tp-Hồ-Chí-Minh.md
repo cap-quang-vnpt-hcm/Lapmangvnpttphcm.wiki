@@ -12,16 +12,16 @@ dành riêng KH lắp mạng tại Q.9, Q.12, Q.Thủ Đức, Q.Bình Tân, H.B�
 - Tốc độ Internet cáp quang sau khi lắp mạng: 30Mbps
 - Truyền hình Mytv gói nâng cao: 158 kênh và chùm kênh VTVCab
 - Mytv xem trên app Mytv được tải về SmartTV
-- Gói mạng từng tháng: 195.000 đồng.
-- Gói mạng 6 tháng tặng 1 tháng: 1.170.000 đồng
-- Gói mạng 12 tháng tặng 3 tháng: 2.340.000 đồng.
+- Gói mạng từng tháng: **195.000 đồng.**
+- Gói mạng 6 tháng tặng 2 tháng: **1.170.000 đồng.**
+- Gói mạng 12 tháng tặng 4 tháng: **2.340.000 đồng.**
 ### b/ Gói Home TV1 dành cho TV không tải được app MytvNET
 - VNPT trang bị SmartBox.
 - Tốc độ Internet cáp quang sau khi lắp mạng: 30Mbps.
 - Truyền hình Mytv gói nâng cao: 158 kênh và chùm kênh VTVCab.
-- Gói mạng từng tháng: 239.000 đồng.
-- Gói mạng 6 tháng tặng 1 tháng: 1.434.000 đồng
-- Gói mạng 12 tháng tặng 3 tháng: 2.868.000 đồng.
+- Gói mạng từng tháng: **239.000 đồng.**
+- Gói mạng 6 tháng tặng 2 tháng: **1.434.000 đồng.**
+- Gói mạng 12 tháng tặng 4 tháng: **2.868.000 đồng.**
 Chi tiêt vui lòng liên hệ: 0822700800 - 0889616679 Mr.Hiệp
 ![VNPT Home TV](http://vnpt24h.vn/uploads/2019/08/homr-tv-vnpt-2019-768x429.gif)
 ----
