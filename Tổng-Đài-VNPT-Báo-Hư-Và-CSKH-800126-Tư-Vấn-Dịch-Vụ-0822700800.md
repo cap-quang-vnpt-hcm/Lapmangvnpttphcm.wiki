@@ -66,6 +66,7 @@ Cú Pháp Chung [MÃ VÙNG]800126
 * Tổng đài VNPT Vĩnh Long:  0270.800126
 * Tổng đài VNPT Vĩnh Phúc:  0211.800126
 * Tổng đài VNPT Yên Bái:  0216.800126
+![Tổng đài báo hư và CSKH VNPT toàn quốc](http://vnpt24h.vn/uploads/2019/08/tong-dai-vnpt-cac-tinh.gif)
 ----
 CHI TIẾT VUI LÒNG LIÊN HỆ: 0822.700.800 HOẶC 0889.616.679
 -----
@@ -80,4 +81,4 @@ CHI TIẾT VUI LÒNG LIÊN HỆ: 0822.700.800 HOẶC 0889.616.679
 * [Home TV3 - 50Mbps - Lắp mạng VNPT truyền hình Mytv tại Tphcm](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-tv3-toc-do-50mbps-va-tv-tu-232k-th.html) - từ 265.000 đ/tháng.
 
 ----
-Tag: 
+Tag: [#TongDaiVNPT]
