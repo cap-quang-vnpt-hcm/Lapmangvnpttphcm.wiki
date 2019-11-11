@@ -1,6 +1,7 @@
 # TỔNG ĐÀI VNPT BÁO HƯ VÀ CHĂM SÓC KHÁCH HÀNG 800126
 ## Tổng Đài VNPT Báo Hư, Báo Hỏng Và CSKH Các Tỉnh Thành Việt Nam
 ## **Tổng Đài VNPT Tư Vấn Đăng Ký Dịch Vụ: 0822.700.800 - 0889.616.679**
+Sau đây là các số tổng đài báo hư, báo hỏng, CSKH VNPT các tỉnh thành Việt Nam.
 Cú Pháp Chung [MÃ VÙNG]800126
 * Tổng đài VNPT An Giang:  0296.800126
 * Tổng đài VNPT Bà Rịa - Vũng Tàu:  0254.800126
@@ -67,3 +68,16 @@ Cú Pháp Chung [MÃ VÙNG]800126
 * Tổng đài VNPT Yên Bái:  0216.800126
 ----
 CHI TIẾT VUI LÒNG LIÊN HỆ: 0822.700.800 HOẶC 0889.616.679
+-----
+## CÁC GÓI CƯỚC HOME CỦA VNPT TP.HCM 2019
+## CÁC GÓI INTERNET, TRUYỀN HÌNH ĐƯỢC NHIỀU KHÁCH HÀNG LỰA CHỌN
+* [Home 1 tốc độ 30Mbps của vnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mbps-home1.html) -189.000 đ/tháng, Home 1 dành riêng KH đăng ký internet cáp quang VNPT thuộc quận huyện ngoại thành Tp.HCM. 
+* [Home 2 tốc độ 40Mbps của vnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-40mb-home-2.html) -219.000 đ/tháng
+* [Home 3 tốc độ 50Mbps của vnpt](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-3-toc-do-50mbps.html) -259.000 đ/tháng.
+### COMBO INTERNET + TRUYỀN HÌNH:
+* [Home TV1 - 30Mbps - Lắp mạng và truyền hình VNPT](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mb-co-truyen-hinh-tu-205k-thang.html) - từ 195.000 đ/tháng.
+* [Home TV2 - 40Mbps - Lắp mạng internet truyền hình VNPT](http://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html) - từ 225.000 đ/tháng.
+* [Home TV3 - 50Mbps - Lắp mạng VNPT truyền hình Mytv tại Tphcm](http://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-tv3-toc-do-50mbps-va-tv-tu-232k-th.html) - từ 265.000 đ/tháng.
+
+----
+Tag: 
