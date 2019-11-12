@@ -12,4 +12,6 @@
 - Home TV1 **VNPT 30 Mbps + truyền hình cáp VTVCab**: từ 195.000 đ/tháng.
 - Home TV2 **VNPT 40 Mbps + truyền hình cáp VTVCab**: từ 225.000 đ/tháng.
 - Home TV3 **VNPT 50 Mbps + truyền hình cáp VTVCab**: từ 265.000 đ/tháng.
+### TRUYỀN HÌNH MYTV TRÊN ĐƯỜNG CÁP QUANG VNPT CÓ SẴN:
+- Truyền hình Cáp VNPT Nâng Cao: 
 
