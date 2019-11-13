@@ -1,4 +1,4 @@
-# Hotline 0822700800 VNPT TP Hồ Chí Minh, hỗ trợ tư vấn và đang ký tân nơi.
+# Hotline 0822700800 - VNPT TP Hồ Chí Minh, hỗ trợ tư vấn và đăng ký tân nơi.
 ## Lắp mạng VNPT - **Gói cước Home 2 tốc độ 40Mbps**.
 ## Khuyến mãi 11/2019: trả trước 6 tháng tặng thêm 2 tháng, trả trước 12 tháng tặng thêm 4 tháng
 # **HOME 2 tốc độ 40 Mbps của VNPT**
