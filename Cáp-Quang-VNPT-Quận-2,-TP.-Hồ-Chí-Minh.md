@@ -11,7 +11,7 @@
 ### HOME INTERNET WIFI - VNPT QUẬN 2:
 #### [Home 2](https://github.com/cap-quang-vnpt-hcm/Lapmangvnpttphcm/wiki/L%E1%BA%AFp-m%E1%BA%A1ng-VNPT-G%C3%B3i-c%C6%B0%E1%BB%9Bc-Home-2-t%E1%BB%91c-%C4%91%E1%BB%99-40Mbps) **VNPT 40 Mbps**: 219.000 đ/tháng.
 #### [Home 3](https://github.com/cap-quang-vnpt-hcm/Lapmangvnpttphcm/wiki/L%E1%BA%AFp-m%E1%BA%A1ng-VNPT-G%C3%B3i-c%C6%B0%E1%BB%9Bc-Home-3-t%E1%BB%91c-%C4%91%E1%BB%99-50Mbps) **VNPT 50 Mbps**: 259.000 đ/tháng.
-#### [Home NET VNPT 150 Mbps], IP tĩnh: 1.119.000 đ/tháng. 
+#### [Home NET VNPT 150 Mbps](https://github.com/cap-quang-vnpt-hcm/Lapmangvnpttphcm/wiki/vnpt-tphcm---vnpt-internet-G%C3%B3i-C%C6%B0%E1%BB%9Bc-Internet-Home-Net-150Mbps-IP-T%C4%A9nh-CKQT-T%E1%BB%91i-Thi%E1%BB%83u), IP tĩnh: 1.119.000 đ/tháng. 
 ### [COMBO WIFI + TRUYỀN HÌNH VTV-CAB - VNPT QUẬN 2:](http://vnpt24h.vn/bang-gia-cap-quang-vnpt)
 #### [Home TV2](https://github.com/cap-quang-vnpt-hcm/Lapmangvnpttphcm/wiki/L%E1%BA%AFp-M%E1%BA%A1ng-VNPT-G%C3%B3i-Home-TV2-T%E1%BB%91c-%C4%90%E1%BB%99-40Mbps-Truy%E1%BB%81n-H%C3%ACnh-C%C3%A1p-Mytv-N%C3%A2ng-Cao-Gi%C3%A1-R%E1%BA%BB-225.000-%C4%90%E1%BB%93ng-1-Th%C3%A1ng-VNPT-Tp-H%E1%BB%93-Ch%C3%AD-Minh) **VNPT 40 Mbps + truyền hình cáp VTVCab**: từ 225.000 đ/tháng.
 #### [Home TV3](https://github.com/cap-quang-vnpt-hcm/Lapmangvnpttphcm/wiki/VNPT-50Mbps-V%C3%A0-Mytv-L%E1%BA%AFp-M%E1%BA%A1ng-VNPT-G%C3%B3i-Home-TV3-T%E1%BB%91c-%C4%90%E1%BB%99-50Mbps-Truy%E1%BB%81n-H%C3%ACnh-C%C3%A1p-Mytv-N%C3%A2ng-Cao-Khuy%E1%BA%BFn-M%C3%A3i-Gi%C3%A1-R%E1%BA%BB-265.000-%C4%90%E1%BB%93ng-1-Th%C3%A1ng-VNPT-Tp-H%E1%BB%93-Ch%C3%AD-Minh) **VNPT 50 Mbps + truyền hình cáp VTVCab**: từ 265.000 đ/tháng.
