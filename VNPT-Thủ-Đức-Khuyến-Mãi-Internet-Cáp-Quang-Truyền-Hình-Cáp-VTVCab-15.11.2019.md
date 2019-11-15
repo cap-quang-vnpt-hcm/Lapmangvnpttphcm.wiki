@@ -1,5 +1,5 @@
 # [15/11/2019] **VNPT Thủ Đức** Khuyến Mãi Internet Cáp Quang Truyền Hình Cáp VTVCab.
-- Lắp đặt internet cáp quang tại quận Thủ Đức các gói cước **Home 1 30 Mbps**, **Home 2 40 Mbps**, **Home 3 50 Mbps**, **Home TV1 30 Mbps** (1 TV), **Home TV2 40 Mbps** (1 TV), **Home TV3 50 Mbps** (1 TV) trả trước 6 tháng tặng 2 tháng, trả trước 12 tháng tặng thêm 4 tháng.
+- Lắp đặt internet cáp quang **VNPT tại quận Thủ Đức** các gói cước **Home 1 30 Mbps**, **Home 2 40 Mbps**, **Home 3 50 Mbps**, **Home TV1 30 Mbps** (1 TV), **Home TV2 40 Mbps** (1 TV), **Home TV3 50 Mbps** (1 TV) trả trước 6 tháng tặng 2 tháng, trả trước 12 tháng tặng thêm 4 tháng.
 - Bổ sung 18 kênh VTVCab giá không đổi. Danh sách kênh xem [**_tại đây_**](http://vnpt24h.vn/danh-sach-kenh-mytv)
 # MỜI QUÝ KHÁCH THAM KHẢO CÁC GÓI CƯỚC ĐƯỢC NHIỀU KHÁCH HÀNG LỰA CHỌN ĐĂNG KÝ TẠI QUẬN THỦ ĐỨC
 ### HOME INTERNET WIFI: 6 tháng tặng 2 tháng, 12 tháng tặng 4 tháng
