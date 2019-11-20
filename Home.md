@@ -20,3 +20,6 @@ Welcome to the Lapmangvnpttphcm wiki!
 * [VNPT huyện Củ Chi]()
 * [VNPT huyện Nhà Bè]()
 * [VNPT huyện Cần Giờ]()
+---
+![Bảng giá cáp quang VNPT Tp Hồ Chí Minh](http://vnpt24h.vn/uploads/2019/11/bang-gia-lap-man-vnpt-tphcm.gif)
+
