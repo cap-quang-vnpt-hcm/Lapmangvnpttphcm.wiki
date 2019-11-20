@@ -1,7 +1,7 @@
 Welcome to the Lapmangvnpttphcm wiki!
 ![Hotline tư vấn và đăng ký](http://vnpt24h.vn/uploads/2019/11/hotline-tu-van-vnpt-cap-quang-vnpt24h.png)
 * [VNPT Quận 1](https://github.com/cap-quang-vnpt-hcm/vnpt-quan-1) 
-* [VNPT Quận 2](https://github.com/cap-quang-vnpt-hcm/vnpt-quan-2)
+* [VNPT Quận 2](https://github.com/cap-quang-vnpt-hcm/Lapmangvnpttphcm/wiki/C%C3%A1p-Quang-VNPT-Qu%E1%BA%ADn-2,-TP.-H%E1%BB%93-Ch%C3%AD-Minh)
 * [VNPT Quận 3](https://github.com/cap-quang-vnpt-hcm/vnpt-quan-3)
 * [VNPT Quận 4](https://github.com/cap-quang-vnpt-hcm/vnpt-quan-4-tphcm)
 * [VNPT Quận 5](https://github.com/cap-quang-vnpt-hcm/vnpt-quan-5)
