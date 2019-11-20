@@ -88,3 +88,10 @@ Gói cước từng tháng: 1.320.000 đồng. Giá cước sau khuyến mãi 1.
 * Cước từng tháng: 3.300.000 đồng
 > HOTLINE TƯ VẤN VÀ ĐK DỊCH VỤ CÁP QUANG TRUYỀN HÌNH VNPT: 0822700800 - 0889616679
 
+* [Cáp quang VNPT Tân Nhựt](https://github.com/cap-quang-vnpt-hcm/Lapmangvnpttphcm/wiki/L%E1%BA%AFp-m%E1%BA%A1ng-c%C3%A1p-quang-VNPT-T%C3%A2n-Nh%E1%BB%B1t---VNPT-B%C3%ACnh-Ch%C3%A1nh)
+* Cáp quang VNPT Tân Túc
+* Cáp quang VNPT Tân Kiên
+* Cáp quang VNPT Tân An Phú Tây
+* Cáp quang VNPT Bình Chánh
+
+
