@@ -18,7 +18,7 @@ Welcome to the Lapmangvnpttphcm wiki!
 * [VNPT huyện Hóc Môn]()
 * [VNPT huyện Bình Chánh](https://github.com/cap-quang-vnpt-hcm/Lapmangvnpttphcm/wiki/L%E1%BA%AFp-M%E1%BA%A1ng-VNPT-Huy%E1%BB%87n-B%C3%ACnh-Ch%C3%A1nh-Khuy%E1%BA%BFn-M%C3%A3i-C%C3%A1p-Quang-VNPT-Huy%E1%BB%87n-B%C3%ACnh-Ch%C3%A1nh)
 * [VNPT huyện Củ Chi]()
-* [VNPT huyện Nhà Bè]()
+* [VNPT huyện Nhà Bè](http://vnpt24h.vn/fibervnn/lap-mang-vnpt-nha-be-bid101.html)
 * [VNPT huyện Cần Giờ]()
 ---
 ![Bảng giá cáp quang VNPT Tp Hồ Chí Minh](http://vnpt24h.vn/uploads/2019/11/bang-gia-lap-man-vnpt-tphcm.gif)
