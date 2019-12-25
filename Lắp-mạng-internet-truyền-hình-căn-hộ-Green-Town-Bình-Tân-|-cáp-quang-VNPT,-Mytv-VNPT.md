@@ -1,6 +1,7 @@
 # Lắp mạng internet truyền hình căn hộ Green Town Bình Tân
 
 VNPT Bình Tân trân trọng kính chào quý khách!
+![](https://vnpt24h.vn/uploads/2019/06/200x200-VNPT-BINH-TAN.gif)
 
 ## Bảng giá lắp đặt internet truyền hình VNPT tại căn hộ Green Town Bình Tân
 
@@ -20,25 +21,24 @@ Từ ngày 16/10/2019, VNPT bổ sung thêm 18 kênh VTVCab vào gói [Home TV2 
 
 Danh sách kênh truyền hình Mytv, VTVCab, quý khách xem tại đây.
 
-HOME TV DÙNG TRÊN TV THÔNG MINH (Smart TV tải và cài được app Mytv Net)
-
-- Home TV2: 40 Mbps + Mytv nâng cao 176 kênh, từng tháng 225.000 đồng, 6 tháng tặng 2 tháng 1.350.000 đồng.
-- Home TV3: 50 Mbps + Mytv nâng cao 176 kênh, từng tháng 248.500 đồng, 6 tháng tặng 2 tháng 1.491.000 đồng.
-- Home TV3-VIP: 50 Mbps + Mytv VIP 176 kênh và gói Film+, từng tháng 265.000 đồng, 6 tháng tặng 2 tháng 1.590.000 đồng.
+[HOME TV](https://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mb-co-truyen-hinh-tu-205k-thang.html) DÙNG TRÊN TV THÔNG MINH (Smart TV tải và cài được app Mytv Net)
+- [Home TV2](https://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html): 40 Mbps + Mytv nâng cao 176 kênh, từng tháng 225.000 đồng, 6 tháng tặng 2 tháng 1.350.000 đồng.
+- [Home TV3](https://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-tv3-toc-do-50mbps-va-tv-tu-232k-th.html): 50 Mbps + Mytv nâng cao 176 kênh, từng tháng 248.500 đồng, 6 tháng tặng 2 tháng 1.491.000 đồng.
+- [Home TV3-VIP](https://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-tv3-toc-do-50mbps-va-tv-tu-232k-th.html): 50 Mbps + Mytv VIP 176 kênh và gói Film+, từng tháng 265.000 đồng, 6 tháng tặng 2 tháng 1.590.000 đồng.
 
 HOME TV DÙNG TRÊN TV THƯỜNG (TV không cài được app Mytv Net)
 
 VNPT trang bị miễn phí Smart Box, biến TV thường thành TV thông minh, tích hợp sẵn App Mytv Net, Youtube...
 
-- Home TV2: 40 Mbps + Mytv nâng cao 176 kênh, từng tháng 269.000 đồng, 6 tháng tặng 2 tháng 1.614.000 đồng.
-- Home TV3: 50 Mbps + Mytv nâng cao 176 kênh, từng tháng 292.500 đồng, 6 tháng tặng 2 tháng 1.755.000 đồng.
+- [Home TV2](https://vnpt24h.vn/fibervnn/goi-cuoc-40m-vnpt-truyen-hinh-mytv.html): 40 Mbps + Mytv nâng cao 176 kênh, từng tháng 269.000 đồng, 6 tháng tặng 2 tháng 1.614.000 đồng.
+- [Home TV3](https://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-home-tv3-toc-do-50mbps-va-tv-tu-232k-th.html): 50 Mbps + Mytv nâng cao 176 kênh, từng tháng 292.500 đồng, 6 tháng tặng 2 tháng 1.755.000 đồng.
 - Home TV3-VIP: 50 Mbps + Mytv VIP 176 kênh và gói Film+, từng tháng 309.000 đồng, 6 tháng tặng 2 tháng 1.854.000 đồng.
 
-Gói HOME COMBO: tích hợp 3 dịch vụ wifi cáp quang + truyền hình Mytv + di động vinaphone
+[Gói HOME COMBO](https://vnpt24h.vn/home-combo-vnpt): tích hợp 3 dịch vụ wifi cáp quang + truyền hình Mytv + di động vinaphone
 
-Home combo là gói cước tích hợp dành cho các Hộ Gia đình có nhu cầu sử dụng đồng thời nhiều dịch vụ như Internet, Truyền hình và di động của VNPT. Khi sử dụng gói cước, khách hàng có thể sử dụng chung data, thoại nội nhóm miễn phí giữa các thành viên...
+[Home combo](https://vnpt24h.vn/home-combo-vnpt) là gói cước tích hợp dành cho các Hộ Gia đình có nhu cầu sử dụng đồng thời nhiều dịch vụ như Internet, Truyền hình và di động của VNPT. Khi sử dụng gói cước, khách hàng có thể sử dụng chung data, thoại nội nhóm miễn phí giữa các thành viên...
 
-Home Thể Thao tại căn hộ Green Town Bình Tân
+[** Home Thể Thao tại căn hộ Green Town Bình Tân**](https://vnpt24h.vn/lap-mang-wifi-can-ho-green-town-binh-tan/lap-mang-internet-truyen-hinh-can-ho-green-town-binh-tan.html)
 
 - Internet Cáp quang (*): Tốc độ 50Mbps: phù hợp với gia đình 4 - 5 thành viên cùng lướt web, xem truyền hình, tận hưởng thể thao đỉnh cao
 
@@ -64,9 +64,9 @@ Home Thể Thao tại căn hộ Green Town Bình Tân
 
 Khi đăng ký lắp internet truyền hình gói Home Thể Thao K+ tại căn hộ Green Town Bình Tân, quý khách được tặng 2 sim 4G vinaphone miễn phí.
 
-Home Tiết Kiệm tại căn hộ Green Town Bình Tân
+[Home Tiết Kiệm tại căn hộ Green Town Bình Tân](https://vnpt24h.vn/lap-mang-wifi-can-ho-green-town-binh-tan/lap-mang-internet-truyen-hinh-can-ho-green-town-binh-tan.html)
 
-Gói Home Tiết Kiệm phù hợp với khách hàng có nhu cầu sử dụng đa dịch vụ với mức giá phải chăng.
+Gói [Home Tiết Kiệm](https://vnpt24h.vn/fibervnn/cap-quang-vnpt-goi-cuoc-home-tiet-kiem.html) phù hợp với khách hàng có nhu cầu sử dụng đa dịch vụ với mức giá phải chăng.
 
 - Internet Cáp quang (*): Tốc độ 36Mbps: phù hợp với gia đình 2 - 3 thành viên cùng lướt web, xem phim.
 
@@ -89,39 +89,40 @@ Gói Home Tiết Kiệm phù hợp với khách hàng có nhu cầu sử dụng 
 Lưu ý: Giá gói chưa bao gồm bộ giải mã Set-top-box cho TV thông thường.
 
 CÁC GÓI CƯỚC HOME COMBO KHÁC CỦA VNPT TẠI CĂN HỘ GREEN TOWN BÌNH TÂN
-Home Game - 50Mbps
-Home Kết Nối - 50Mbps
-Home Giải Trí - 50Mbps
-GÓI CƯỚC GIA ĐÌNH GD VNPT TẠI CĂN HỘ GREEN TOWN BÌNH TÂN
+[Home Game - 50Mbps](https://vnpt24h.vn/home-combo-vnpt-2019/cap-quang-vnpt-goi-cuoc-home-game.html)
+[Home Kết Nối - 50Mbps](https://vnpt24h.vn/fibervnn/cap-quang-vnpt-goi-cuoc-home-ket-noi.html)
+[Home Giải Trí - 50Mbps](https://vnpt24h.vn/fibervnn/cap-quang-vnpt-goi-cuoc-home-giai-tri.html)
+
+## GÓI CƯỚC GIA ĐÌNH GD VNPT TẠI CĂN HỘ GREEN TOWN BÌNH TÂN
 
 Gói cước Gia đình VNPT GD là gói cước tích hợp nhiều dịch vụ Thoại - Data di động dùng chung - Internet Cáp quang - Truyền hình của VNPT:
 
 Dịch vụ tích hợp: Các dịch vụ Internet FiberVNN, MyTV Net, VinaPhone.
 Đối tượng áp dụng: Dành cho các hộ gia đình có nhu cầu sử dụng cùng lúc các dịch vụ băng rộng FiberVNN và dịch vụ cố định, di động VinaPhone.
 
-GÓI CƯỚC GIA ĐÌNH GD0 VNPT
+[GÓI CƯỚC GIA ĐÌNH GD0 VNPT](https://youtu.be/nWA8Vxj1OTs)
 
-Tốc độ internet cáp quang 40Mbps
-Mytv Net trong gói GD0 VNPT: 122 kênh, đăng nhập cùng lúc 3 thiết bị, xem trên app Mytv NET
-Data chia sẻ, dùng chung trong nhóm: 9GB/tháng
-SL thành viên tối đa (đã bao gồm chủ nhóm): 6
-SL thành viên MIỄN PHÍ (đã bao gồm chủ nhóm): 4
-Gọi nội nhóm MIỄN PHÍ: Miễn phí gọi di động trong nhóm; gọi cố định tối đa 500 Phút/TB/tháng - Phút/TB/tháng
-Giá gói cước GD0 từng tháng (VNĐ, có VAT): 235.000 đ
-Giá gói 6 tháng tặng thêm 1 tháng (VNĐ, có VAT): 1.410.000 đ
-Giá gói 12 tháng tặng thêm 3 tháng (VNĐ, có VAT): 2.820.000 đ
+* Tốc độ internet cáp quang 40Mbps
+* Mytv Net trong gói GD0 VNPT: 122 kênh, đăng nhập cùng lúc 3 thiết bị, xem trên app Mytv NET
+* Data chia sẻ, dùng chung trong nhóm: 9GB/tháng
+* SL thành viên tối đa (đã bao gồm chủ nhóm): 6
+* SL thành viên MIỄN PHÍ (đã bao gồm chủ nhóm): 4
+* Gọi nội nhóm MIỄN PHÍ: Miễn phí gọi di động trong nhóm; gọi cố định tối đa 500 Phút/TB/tháng - Phút/TB/tháng
+* Giá gói cước GD0 từng tháng (VNĐ, có VAT): 235.000 đ
+* Giá gói 6 tháng tặng thêm 1 tháng (VNĐ, có VAT): 1.410.000 đ
+* Giá gói 12 tháng tặng thêm 3 tháng (VNĐ, có VAT): 2.820.000 đ
 
-GÓI CƯỚC GIA ĐÌNH GD2 VNPT
+[GÓI CƯỚC GIA ĐÌNH GD2 VNPT](https://youtu.be/kyjkQagd18I)
 
-Tốc độ internet cáp quang 50Mbps
-Mytv Net trong gói GD2 VNPT: 122 kênh, đăng nhập cùng lúc 3 thiết bị, xem trên app Mytv NET
-Data chia sẻ, dùng chung trong nhóm: 12GB/tháng
-SL thành viên tối đa (đã bao gồm chủ nhóm): 6
-SL thành viên MIỄN PHÍ (đã bao gồm chủ nhóm): 5
-Gọi nội nhóm MIỄN PHÍ: Miễn phí gọi di động trong nhóm; gọi cố định tối đa 500 Phút/TB/tháng - Phút/TB/tháng
-Giá gói cước GD0 từng tháng (VNĐ, có VAT): 275.000 đ
-Giá gói 6 tháng tặng thêm 1 tháng (VNĐ, có VAT): 1.650.000 đ
-Giá gói 12 tháng tặng thêm 3 tháng (VNĐ, có VAT): 3.300.000 đ
+* Tốc độ internet cáp quang 50Mbps
+* Mytv Net trong gói GD2 VNPT: 122 kênh, đăng nhập cùng lúc 3 thiết bị, xem trên app Mytv NET
+* Data chia sẻ, dùng chung trong nhóm: 12GB/tháng
+* SL thành viên tối đa (đã bao gồm chủ nhóm): 6
+* SL thành viên MIỄN PHÍ (đã bao gồm chủ nhóm): 5
+* Gọi nội nhóm MIỄN PHÍ: Miễn phí gọi di động trong nhóm; gọi cố định tối đa 500 Phút/TB/tháng - Phút/TB/tháng
+* Giá gói cước GD0 từng tháng (VNĐ, có VAT): 275.000 đ
+* Giá gói 6 tháng tặng thêm 1 tháng (VNĐ, có VAT): 1.650.000 đ
+* Giá gói 12 tháng tặng thêm 3 tháng (VNĐ, có VAT): 3.300.000 đ
 
 -----------------------------------------------
 
@@ -137,9 +138,9 @@ Tag: #internetgreentown #truyenhinhgreentown #capquanggreentown #vtvcabgreentown
 
 Có thể bạn quan tâm:
 
-Lắp mạng VNPT chung cư Hoàng Quân HOF - HQC Hồ Học Lãm
-Lắp mạng VNPT chung cư Hoàng Quân Nguyễn Văn Linh
-Lắp mạng VNPT chung cư Starlight Quận 6
-Lắp mạng VNPT chung cư Moonlight Park View
-Lắp mạng VNPT chung cư Tân Mai
-Lắp mạng VNPT chung cư Nhất Lan 3
+* [Lắp mạng VNPT chung cư Hoàng Quân HOF - HQC Hồ Học Lãm](https://vnpt24h.vn/fibervnn/khuyen-mai-lap-internet-truyen-hinh-vnpt-chung-cu-hoang-quan-hof-hqc-ho-hoc-lam.html)
+* [Lắp mạng VNPT chung cư Hoàng Quân Nguyễn Văn Linh](https://vnpt24h.vn/fibervnn/lap-internet-truyen-hinh-chung-cu-hoang-quan-hqc-plaza.html)
+* Lắp mạng VNPT chung cư Starlight Quận 6
+* Lắp mạng VNPT chung cư Moonlight Park View
+* Lắp mạng VNPT chung cư Tân Mai
+* Lắp mạng VNPT chung cư Nhất Lan 3
