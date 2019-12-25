@@ -124,6 +124,8 @@ Dịch vụ tích hợp: Các dịch vụ Internet FiberVNN, MyTV Net, VinaPhone
 * Giá gói 6 tháng tặng thêm 1 tháng (VNĐ, có VAT): 1.650.000 đ
 * Giá gói 12 tháng tặng thêm 3 tháng (VNĐ, có VAT): 3.300.000 đ
 
+Video Lắp mạng VNPT căn hộ Green Town Bình Tân - VNPT Bình Tân: https://youtu.be/jz2qTv9tJu8
+
 -----------------------------------------------
 
 Sale Admin VNPT TP. Hồ Chí Minh
