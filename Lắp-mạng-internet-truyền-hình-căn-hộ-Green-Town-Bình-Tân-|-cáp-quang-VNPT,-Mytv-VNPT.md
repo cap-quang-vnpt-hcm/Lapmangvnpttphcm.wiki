@@ -4,7 +4,7 @@ VNPT Bình Tân trân trọng kính chào quý khách!
 ![](https://vnpt24h.vn/uploads/2019/06/200x200-VNPT-BINH-TAN.gif)
 
 ## Bảng giá lắp đặt internet truyền hình VNPT tại căn hộ Green Town Bình Tân
-
+![](https://vnpt24h.vn/uploads/2019/11/bang-gia-home-internet-home-tv-noi-thanh.gif)
 _Bảng giá áp dụng từ 01/06/2019, ngày cập nhật 24/12/2019._
 
 [VNPT Bình Tân](https://vnpt24h.vn/lap-mang-wifi-can-ho-green-town-binh-tan/lap-mang-internet-truyen-hinh-can-ho-green-town-binh-tan.html) kính gửi quý khách Bảng giá lắp mạng wifi internet truyền hình Mytv căn hộ Green Town Bình Tân chi tiết như sau:
@@ -134,9 +134,9 @@ Mobile: 0822700800 hoặc 0911870868 Mr.Hiệp
 
 Kênh youtube VNPT TP.HCM: https://www.youtube.com/channel/UCHCbBY7ZHyvxBltY5LJ2wlw
 
-Tag: #internetgreentown #truyenhinhgreentown #capquanggreentown #vtvcabgreentown #internetcanhogreentown #truyenhinhgreentown
+Tag: [#internetgreentown](https://vnpt24h.vn/lap-mang-wifi-can-ho-green-town-binh-tan/lap-mang-internet-truyen-hinh-can-ho-green-town-binh-tan.html) [#truyenhinhgreentown](https://vnpt24h.vn/lap-mang-wifi-can-ho-green-town-binh-tan/lap-mang-internet-truyen-hinh-can-ho-green-town-binh-tan.html) [#capquanggreentown](https://vnpt24h.vn/lap-mang-wifi-can-ho-green-town-binh-tan/lap-mang-internet-truyen-hinh-can-ho-green-town-binh-tan.html) [#vtvcabgreentown](https://vnpt24h.vn/lap-mang-wifi-can-ho-green-town-binh-tan/lap-mang-internet-truyen-hinh-can-ho-green-town-binh-tan.html) [#internetcanhogreentown](https://vnpt24h.vn/lap-mang-wifi-can-ho-green-town-binh-tan/lap-mang-internet-truyen-hinh-can-ho-green-town-binh-tan.html) [#truyenhinhgreentown](https://vnpt24h.vn/lap-mang-wifi-can-ho-green-town-binh-tan/lap-mang-internet-truyen-hinh-can-ho-green-town-binh-tan.html)
 
-Có thể bạn quan tâm:
+## Có thể bạn quan tâm:
 
 * [Lắp mạng VNPT chung cư Hoàng Quân HOF - HQC Hồ Học Lãm](https://vnpt24h.vn/fibervnn/khuyen-mai-lap-internet-truyen-hinh-vnpt-chung-cu-hoang-quan-hof-hqc-ho-hoc-lam.html)
 * [Lắp mạng VNPT chung cư Hoàng Quân Nguyễn Văn Linh](https://vnpt24h.vn/fibervnn/lap-internet-truyen-hinh-chung-cu-hoang-quan-hqc-plaza.html)
